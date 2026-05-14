@@ -1,0 +1,8 @@
+
+
+===== NEW ORDER =====
+Date: 2026-05-14 14:28:02
+Labubu: Rare Labubu | name: Labubu, color: Orange, gender: Undecided, accessory: Clock
+Price: 30€
+=====================
+
